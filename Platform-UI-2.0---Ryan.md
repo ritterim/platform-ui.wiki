@@ -80,6 +80,10 @@
 
 ## Components
 
+### Cards
+  - Style for content
+  - Do not need things like `.card__header`
+
 ### Buttons
   - Do not need color variations
   - Possible variations:
