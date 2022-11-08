@@ -13,6 +13,60 @@
     - Buttons
     - Backgrounds
 
+### Design Tokens example
+
+These are based on Stephanie's a11y tokens, anything else we can generate to `:root` from Platform UI itself.
+
+```
+module.exports = [
+  {
+    name: "primary",
+    color: "#003f70"
+  },
+  {
+    name: "secondary",
+    color: "#91b9dc"
+  },
+  {
+    name: "button-primary",
+    color: "#3f7bad"
+  },
+  {
+    name: "button-secondary",
+    color: "#e58967"
+  },
+  {
+    name: "message-success",
+    color: "green",
+    backgroundColor: "#d4edda",
+    borderColor: "limegreen"
+  },
+  {
+    name: "message-error",
+    color: "tomato",
+    backgroundColor: "#ffe5e0"
+  },
+  {
+    name: "message-warning",
+    color: "#866657",
+    backgroundColor: "#ffeeba"
+  },
+  {
+    name: "message-info",
+    color: "#3f7bad",
+    backgroundColor: "#E5F5FF"
+  },
+  {
+    name: "text",
+    color: "#333333"
+  },
+  {
+    name: "link",
+    color: "dodgerblue"
+  }
+];
+```
+
 ## Concepts
 
 - [ ] Accessibility - How far do we want to go? @mrtrimble 
