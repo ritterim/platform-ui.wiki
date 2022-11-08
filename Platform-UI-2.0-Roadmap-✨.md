@@ -37,24 +37,19 @@ module.exports = [
   },
   {
     name: "message-success",
-    color: "green",
-    backgroundColor: "#d4edda",
-    borderColor: "limegreen"
+    color: "green"
   },
   {
     name: "message-error",
-    color: "tomato",
-    backgroundColor: "#ffe5e0"
+    color: "tomato"
   },
   {
     name: "message-warning",
-    color: "#866657",
-    backgroundColor: "#ffeeba"
+    color: "#866657"
   },
   {
     name: "message-info",
-    color: "#3f7bad",
-    backgroundColor: "#E5F5FF"
+    color: "#3f7bad"
   },
   {
     name: "text",
