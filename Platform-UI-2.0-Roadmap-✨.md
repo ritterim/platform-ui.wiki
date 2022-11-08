@@ -67,6 +67,9 @@ module.exports = [
 - [ ] Accessibility - How far do we want to go? @mrtrimble 
     - If we go down this road, consider established [ARIA patterns](https://www.w3.org/WAI/ARIA/apg/patterns/) during the re-write
     - The [Disclosure pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) is very similar to our loose interpretation of the accordion pattern. Group discussion here.
+    - Minimal viable accessibility: Add aria attributes to places that make sense and that someone using our framework may not be able to add themselves
+       - For example: When opening and closing drawers / accordions / etc, toggle aria attributes such as `aria-expanded`.
+       - Codepen Example, see toggling of aria-expanded: [https://codepen.io/mrtrimble/pen/eYKJLQv/b907599d2d1aa2484c9f2bdddb683079](https://codepen.io/mrtrimble/pen/eYKJLQv/b907599d2d1aa2484c9f2bdddb683079)
 
 ## Global considerations
 
