@@ -1,1 +1,0 @@
-This is a good place to take notes of any additions or changes we make to Platform UI.
