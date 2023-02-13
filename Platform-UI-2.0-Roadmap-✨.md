@@ -5,6 +5,7 @@
 - Fluid typography
 - clamp()
 - Fluid spacing
+- flexbox gutters
 - Logical properties
 - Theming
 
