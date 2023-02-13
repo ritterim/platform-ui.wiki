@@ -1,3 +1,13 @@
+## Goals
+
+- CSS grid 
+- Fluid spacing
+- Fluid typography
+- clamp()
+- Fluid spacing
+- Logical properties
+- Theming
+
 ## PlatformUI website
 
 - [ ] Preserve current documentation as `/docs/{version number}` in an attempt to preserve older SEO traffic
