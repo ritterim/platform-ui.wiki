@@ -82,12 +82,21 @@ module.exports = [
        - For example: When opening and closing drawers / accordions / etc, toggle aria attributes such as `aria-expanded`.
        - Codepen Example, see toggling of aria-expanded: [https://codepen.io/mrtrimble/pen/eYKJLQv/b907599d2d1aa2484c9f2bdddb683079](https://codepen.io/mrtrimble/pen/eYKJLQv/b907599d2d1aa2484c9f2bdddb683079)
 
+## Layout
+[Comment](https://github.com/ritterim/platform-ui/issues/794#issuecomment-1429827428)
+Add a grid layout, which I think would be beneficial and cool.
+Depreciate block-container and replace/clean up the syntax with flex.
+
+Each of these could start with a wrapper called flex-wrapper and grid-wrapper. flex-wrapper would essentially replace block-container.
+
+Just an idea and I wanted to document it somewhere.
+
 ## Global considerations
 
 - [ ] Animations/micro-interactions
 - [ ] Defensive CSS
 - [ ] Remove all underscores related to BEM 
-- [ ] `> * + * { margin-block-start: 1.5rem`
+- [ ] `> * + * { margin-block-start: 1.5rem` 👈🏻
 
 ## Components
 ### Accordions
@@ -129,6 +138,7 @@ module.exports = [
 ### Rotating
 ### Readers
 ### Spacers
+Consider adding `auto` sizes. Example: `mx-auto` to center content.
 
 - [ ] Rewrite to encompass [CSS logical properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties)
 
