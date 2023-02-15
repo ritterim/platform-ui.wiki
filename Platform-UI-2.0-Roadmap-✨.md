@@ -8,6 +8,9 @@
 - flexbox gutters
 - Logical properties
 - Theming
+  - top-level rounded/square &dagger;
+
+&dagger; The ability to set corners (buttons, boxes, forms) as rounded to (_n_) or square at a top level ~ possibly on the body tag or generate a version specific pUI file.
 
 ## PlatformUI website
 
