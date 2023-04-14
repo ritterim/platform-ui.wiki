@@ -6,3 +6,4 @@
     - Utilize `css gap` to space blocks rather than calculate width and add spacing
 3. Infobox z-index issues
 4. Mobile margin and padding utilities
+5. Checkbox and radios to Mr. Trimble's grid method
