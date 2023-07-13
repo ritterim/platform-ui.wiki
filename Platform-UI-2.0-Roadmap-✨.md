@@ -76,6 +76,8 @@ module.exports = [
 ];
 ```
 
+> Custom properties fallbacks to document for theming: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values
+
 ## Concepts
 
 - [ ] Accessibility - How far do we want to go? @mrtrimble 
@@ -102,6 +104,11 @@ Just an idea and I wanted to document it somewhere.
 - [ ] `> * + * { margin-block-start: 1.5rem` 👈🏻
 
 ## Components
+
+- add uilayer based on Ryan's example https://codepen.io/mrtrimble/pen/YzRYRqZ/9447d96ce5d604bb5e88fbe299fe51d3?editors=1100
+
+> As of 7/13/2023, support is wide enough. based on GA, our firefox users are below 3% and the vast majority are above 97
+
 ### Accordions
 ### Blockquotes
 ### Buttons
