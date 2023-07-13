@@ -10,3 +10,6 @@
    - https://github.com/ritterim/platform-ui/issues/675
 5. Checkbox and radios to Mr. Trimble's grid method
 6. For the ratio utility, change to use `aspect-ratio`.
+7. Remove `!important` everywhere
+8. Remove all instances using codepoints for icon placement
+   - document things like bulleted list methods (how to use icons as bullets) 
