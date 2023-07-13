@@ -1,3 +1,6 @@
+# Document migration paths wherever needed; 1.x 👉 2.x
+
+
 1. Block Layout Improvements
     - Allow a `block` to also be a `block-container`
       - Currently, this will not work and requires extra markup
