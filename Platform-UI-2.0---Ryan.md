@@ -123,7 +123,7 @@
 
 ## Utilities
 ### Stack Utility / mixin
-  - `> * + * { margin-block-start: 1.5rem`
+  - `> * + * { margin-block-start: 1.5rem; }`
 
 ### Padding and Margin
 - Use Logical Properties, example:
