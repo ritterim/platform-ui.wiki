@@ -96,6 +96,8 @@ Each of these could start with a wrapper called flex-wrapper and grid-wrapper. f
 
 Just an idea and I wanted to document it somewhere.
 
+- Built out a pen for a CSS Grid replacement for `block-container`: [Grid System using CSS Grid](https://codepen.io/mrtrimble/pen/MWZWaja/342f35e920083a42522e0dd859ee0ee1)
+
 ## Global considerations
 
 - [ ] Animations/micro-interactions
