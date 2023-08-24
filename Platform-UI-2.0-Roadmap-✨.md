@@ -78,6 +78,9 @@ module.exports = [
 
 > Custom properties fallbacks to document for theming: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values
 
+### Style Dictionary:
+[Style Dictionary](https://amzn.github.io/style-dictionary/#/) is another tool that could help create design tokens. 
+
 ## Concepts
 
 - [ ] Accessibility - How far do we want to go? @mrtrimble 
