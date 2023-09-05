@@ -122,6 +122,13 @@ Just an idea and I wanted to document it somewhere.
 ### Figures
 ### Images
 ### Info Box
+### Icons
+
+- Vet out usage of SVG only icons instead of icon font
+  - SVG Spritesheets
+  - SVG Component
+  - Some combination of the two
+
 ### Lists
 ### Loaders
 ### Messages
