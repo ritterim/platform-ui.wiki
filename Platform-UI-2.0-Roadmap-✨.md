@@ -82,6 +82,11 @@ module.exports = [
 [Style Dictionary](https://amzn.github.io/style-dictionary/#/) is another tool that could help create design tokens. 
 
 ## Concepts
+- [ ] **USER** Methodology:
+  - **U**tility Classes - Remove all element style modifiers in favor of using utility classes: `button--navy` becomes `button background-navy text-white`
+  - **S**tate Classes - Implement state variations using prefixes: `hover:background-navy` `active:text-bold`
+  - **E**lement Classes - Base component classes: `accordion` `button`
+  - **R**esponsive Classes - Implement responsive variations using suffix: `show:laptop` `ml-3:tablet`
 
 - [ ] Accessibility - How far do we want to go? @mrtrimble 
     - If we go down this road, consider established [ARIA patterns](https://www.w3.org/WAI/ARIA/apg/patterns/) during the re-write
