@@ -184,9 +184,10 @@
 	- Color Functions
 	- Layers
 	- Scoping
-- Sass still provides:
+- Sass does still provides:
 	- Mixins
 	- Loops
+- Write JavaScript to handle loops / mixins
 - Vite compiles many CSS files into one stylesheet
 
 ### Typescript
