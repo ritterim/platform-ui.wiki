@@ -14,11 +14,11 @@
 	- Fluid Spacing Scale
 	- Refactor spacers to prevent overrides and clashing
 - Theming
-	- Built in Light / Dark Modes
 	- Support Custom Themes
 - Typography
 	- Fluid Typographical Scale
 	- Font Families
+		- default font family: `system-ui`
 	- Line height and other spacing
 
 ### Components
@@ -43,11 +43,12 @@
 	- Remove extraneous classes: `drawer__inner` and `drawer__header`
 - Forms
 	- Spacing within forms
-	- Remove unnecessary modifiers: `form--fancy`, `form--bordered`, `form--rounded`, and `form--light`
+	- Remove unnecessary modifiers: `form--fancy`, `form--bordered`, `form--rounded`, and `form--light` - maybe handled via configuration file
 	- Replace Checkboxes & Radios with Shop & Enroll style inputs
 	- Revisit form states: `error`, `success`
 	- Required/Optional Field stylings
 	- Toggle styles: Needs tightened up, determine default stylings
+	- Revisit form stylings
 - Figures
 	- Refactor to be simpler
 - Image Round
@@ -78,15 +79,17 @@
 
 #### New Components
 - Disclosure Component
-- Collapsing Table Component
+- Collapsing Table Component ?
 - Hero Component
 - Icon Component
 - Image Gallery Component
 - Media Component
 - Off-Canvas Navigation Component
 
+
 ### Methodology
 - Discuss BEM methodology
+	- Figure out how we want to approach this
 
 ### Utilities
 - Usage of `!important`
@@ -97,15 +100,17 @@
 	- Discuss adding `rounded` (border radius utility) to borders
 - Cursors
 	- We only have one, should we add more?
-- Height and Width
-	- More granular height options
+- ~~Height and Width~~
+	- ~~More granular height options~~
 - Layouts
+	- Block layout - revisit box model
 	- Remove direction `up` in responsive block utility names
 		- `laptop-up-3` => `laptop-3`
 	- Use `gap` property to provide gutter to block utilities
 	- Review modifiers: `block--shrink`, `block--fill`, and `block--full`
 - Max Container
 	- Maybe `max-container` should be rolled into `block-container`
+		- possibly just a `container` class
 - Screen Readers
 	- Re-name `sr-only` to `visually-hidden`
 - Spacers
@@ -117,9 +122,10 @@
 #### New Utilities
 - CSS Grid Utilities
 - `gap` utilities
+- Flow utility
 - "Exception" utilities
 	- `:not(.fullbleed)`
-
+	- more research / examples
 
 ## Ideas
 
@@ -160,8 +166,7 @@
 	- dotnet projects
 	- Astro projects
 
-
-## Ryan's Weird Ideas™
+## Ryan's Weird Ideas ™
 
 ### Monorepo
 - Build Platform UI as an ecosystem
@@ -184,10 +189,9 @@
 	- Color Functions
 	- Layers
 	- Scoping
-- Sass does still provides:
+- Sass still provides:
 	- Mixins
 	- Loops
-- Write JavaScript to handle loops / mixins
 - Vite compiles many CSS files into one stylesheet
 
 ### Typescript
@@ -200,3 +204,12 @@
 - Tailwind has familiarity amongst developer community
 - Highest coverage for utility classes
 - Only ships what is used
+
+## Notes:
+- Any breaking changes need to have an upgrade path
+- Archive current Platform UI website for former versions
+- Configurable breakpoints
+- Selective Builds
+
+## For Later Versions:
+- Built in Light / Dark Modes
