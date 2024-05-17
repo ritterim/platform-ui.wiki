@@ -19,7 +19,7 @@
 ## Design Tokens
 
 - [ ] Refactor our current sass-map-based variables to leverage CSS Custom Properties and Design Tokens for easy user configuration. 
-    - [CSS Tokenizer](https://github.com/csstools/tokenizer), [companion article](https://bootcamp.uxdesign.cc/simple-design-tokens-with-css-custom-properties-7ab69b71d8ad), Stephanie Eckles [videos](https://vimeo.com/showcase/9736696) (password: 9jS@daGsS?Ws) and [a11y color tokens](https://www.npmjs.com/package/a11y-color-tokens) (first video, :30-:45). 
+    - [CSS Tokenizer](https://github.com/csstools/tokenizer), [companion article](https://bootcamp.uxdesign.cc/simple-design-tokens-with-css-custom-properties-7ab69b71d8ad), Stephanie Eckles [videos](https://vimeo.com/showcase/9736696) and [a11y color tokens](https://www.npmjs.com/package/a11y-color-tokens) (first video, :30-:45). 
     - Light and Dark themes can be considered post the move to design tokens
     - How does this simplify our current approach to high-contrast mode?
 - [ ] What are we dropping/keeping in our token file (what we're currently writing to `:root`
